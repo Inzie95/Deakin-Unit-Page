@@ -1,0 +1,17 @@
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Local editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
